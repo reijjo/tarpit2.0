@@ -68,7 +68,7 @@ async fn main() -> Result<(), StartupError> {
         email: EmailService::new(
             Resend::new(&config.resend_api_key),
             &config.frontend_url,
-            &config.tarpit_domain,
+            &config.tarpit_domain
         ),
     };
 
