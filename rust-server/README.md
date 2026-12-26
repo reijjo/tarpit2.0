@@ -19,7 +19,5 @@ Start project with `cargo run`
 - - `cargo fmt && cargo clippy -- -D warnings && cargo run` formats, lints (warnings as errors), and runs the project once
 
 **fmt** formats the code
-
 **clippy** is a linter
-
 **run** runs the code
